@@ -2,5 +2,5 @@
 numpy==1.26.4
 pandas==2.0.0
 # supar==1.1.4 We use our own fork of supar
-torch==2.1.1
-tqdm==4.66.1
+torch==2.8.0
+tqdm==4.66.3
